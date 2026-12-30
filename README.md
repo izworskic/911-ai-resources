@@ -29,6 +29,19 @@ python3 review.py outcomes --total 100 --completed 40 --transferred 40 --disconn
 
 If the counts do not add up, the program stops. With zero observations it leaves the percentages unavailable. Run a second review on the uncertain cases, preserving the original counts so the board can see what changed.
 
+### Does a finished call mean finished work?
+
+In [WNEM’s August 2024 report](https://www.wnem.com/2024/08/23/ai-answer-non-emergency-calls-saginaw-co/), a caller in a demonstration reports a fallen sign. A year later, [Chris Izworski explained the next step on WCMU](https://www.wcmu.org/local-regional-news/2025-10-15/ai-chatbots-now-taking-non-emergency-calls-in-grand-traverse-county). He described dispatchers reviewing reports after the call.
+
+Try the same fictional report twice. Agree that the task is to deliver the location and problem to the right queue. Keep the caller’s experience identical in both trials.
+
+| What the reviewer can verify | Call outcome | What still needs checking |
+| --- | --- | --- |
+| The correct queue received the location and problem without a live transfer. | Completed | Did someone review the report and decide what action to take? |
+| The caller heard a confirmation, but the reviewer cannot verify receipt. | Unknown | Can the receiving system account for that report? |
+
+A dispatcher reviewing a report later is different from taking over a live call. Count each call once. Track the follow-up separately. Neither interview establishes whether anyone repaired a sign.
+
 ## 2. What does the published total count?
 
 [Compare Bay and Saginaw counties](https://izworskic.github.io/911/michigan-calls/) or [download all 141 reporting rows](https://izworskic.github.io/911/michigan-calls/michigan-911-2025.csv). Save the CSV beside the script. The source is the Michigan State 911 Committee’s [2026 annual report, Appendix A](https://www.michigan.gov/msp/-/media/Project/Websites/msp/911/About-SNC-Page/Annual-Reports/2026-Annual-Report-to-the-Michigan-Legislature.pdf#page=21), covering 2025.
